@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    (function(){var t=localStorage.getItem("canomorph-theme")||"system";document.documentElement.setAttribute("data-theme",t);})();
+  </script>
+  <link rel="icon" href="assets/canomorph-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+
+<title>Canomorph · Ürünler</title>
+</head>
+<body data-page="PAGE">
+  <header class="topbar">
+    <a href="index.html" class="brand"><img src="assets/canomorph-icon.png" alt="">Canomorph</a>
+    <nav class="nav">
+      <a href="products.html" data-nav="products" data-i18n="products">Ürünler</a>
+      <a href="news.html" data-nav="news" data-i18n="news">Duyurular</a>
+    </nav>
+    <div class="settings-wrap">
+      <button id="settings-btn" class="icon-btn" aria-label="Ayarlar" data-i18n-aria="settings">⚙</button>
+      <div id="settings-pop" class="pop" hidden>
+        <div><label for="theme-select" data-i18n="theme">Görünüm</label>
+          <select id="theme-select">
+            <option value="system" data-i18n="system">Sistem</option>
+            <option value="light" data-i18n="light">Açık</option>
+            <option value="dark" data-i18n="dark">Koyu</option>
+          </select></div>
+        <div><label for="lang-select" data-i18n="language">Dil</label>
+          <select id="lang-select"></select></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <h2 data-i18n="allProductsTitle">Tüm ürünler</h2>
+      <div id="product-grid" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer"><p>© <span id="year"></span> Canomorph Creative · <a href="https://github.com/canomorph" target="_blank" rel="noopener">github.com/canomorph</a></p></footer>
+</body>
+</html>
+

@@ -1,87 +1,69 @@
 <!DOCTYPE html>
-<html lang="tr" data-theme="system">
+<html lang="tr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Canomorph</title>
-  <meta name="description" content="Canomorph: CanoMind, CanoLang, CanoAudio ve Otoparcam gibi yazılım ürünleri.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧬</text></svg>">
-  <link rel="stylesheet" href="style.css">
   <script>
-    // Sayfa yüklenmeden önce tema uygulanır (titreme olmasın)
-    (function () {
-      var t = localStorage.getItem('canomorph-theme') || 'system';
-      document.documentElement.setAttribute('data-theme', t);
-    })();
+    (function(){var t=localStorage.getItem("canomorph-theme")||"system";document.documentElement.setAttribute("data-theme",t);})();
   </script>
+  <link rel="icon" href="assets/canomorph-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+
+<title>Canomorph</title>
 </head>
-<body>
+<body data-page="PAGE">
   <header class="topbar">
-    <a href="#top" class="brand">
-      <span class="logo">C</span>
-      <span>Canomorph</span>
-    </a>
+    <a href="index.html" class="brand"><img src="assets/canomorph-icon.png" alt="">Canomorph</a>
     <nav class="nav">
-      <a href="#urunler" data-i18n="nav.products">Ürünler</a>
-      <a href="#duyurular" data-i18n="nav.news">Duyurular</a>
-      <a href="#ayarlar" data-i18n="nav.settings">Ayarlar</a>
+      <a href="products.html" data-nav="products" data-i18n="products">Ürünler</a>
+      <a href="news.html" data-nav="news" data-i18n="news">Duyurular</a>
     </nav>
+    <div class="settings-wrap">
+      <button id="settings-btn" class="icon-btn" aria-label="Ayarlar" data-i18n-aria="settings">⚙</button>
+      <div id="settings-pop" class="pop" hidden>
+        <div><label for="theme-select" data-i18n="theme">Görünüm</label>
+          <select id="theme-select">
+            <option value="system" data-i18n="system">Sistem</option>
+            <option value="light" data-i18n="light">Açık</option>
+            <option value="dark" data-i18n="dark">Koyu</option>
+          </select></div>
+        <div><label for="lang-select" data-i18n="language">Dil</label>
+          <select id="lang-select"></select></div>
+      </div>
+    </div>
   </header>
 
-  <main id="top">
+  <main>
     <section class="hero">
-      <h1 data-i18n="hero.title">Yazılımı sade, işe yarar ve herkes için</h1>
-      <p class="lead" data-i18n="hero.lead">Canomorph; diyagram, dil öğrenme, ses ve günlük yaşamı kolaylaştıran araçlar geliştirir.</p>
-      <div class="hero-actions">
-        <a class="btn primary" href="#urunler" data-i18n="hero.cta">Ürünleri keşfet</a>
-        <a class="btn" href="https://github.com/canomorph" target="_blank" rel="noopener">GitHub</a>
-      </div>
+      <img src="assets/canomorph-icon.png" alt="Canomorph">
+      <h1 data-i18n="heroTitle">Yazılımı sade, işe yarar ve herkes için</h1>
+      <p class="lead" data-i18n="heroLead">Canomorph; diyagram, dil öğrenme, ses ve günlük yaşamı kolaylaştıran araçlar geliştirir.</p>
+      <div class="actions"><a class="btn primary" href="products.html" data-i18n="heroCta">Ürünleri keşfet</a></div>
     </section>
 
-    <section id="urunler" class="section">
-      <h2 data-i18n="products.title">Ürünlerimiz</h2>
-      <p class="muted" data-i18n="products.sub">Geliştirdiğimiz uygulamalar ve kendi sayfaları.</p>
+    <section class="section">
+      <h2 data-i18n="productsTitle">Ürünlerimiz</h2>
       <div id="product-grid" class="grid"></div>
+      <div id="more-products" class="actions" hidden><a class="btn" href="products.html" data-i18n="allProducts">Tüm ürünleri görüntüle</a></div>
     </section>
 
-    <section id="duyurular" class="section">
-      <h2 data-i18n="news.title">Duyurular</h2>
+    <section class="section">
+      <h2 data-i18n="newsTitle">Duyurular</h2>
       <ul id="news-list" class="news"></ul>
+      <div id="more-news" class="actions" hidden><a class="btn" href="news.html" data-i18n="allNews">Tüm duyuruları görüntüle</a></div>
     </section>
 
-    <section id="ayarlar" class="section">
-      <h2 data-i18n="settings.title">Ayarlar</h2>
-      <div class="settings-card">
-        <div class="setting">
-          <div>
-            <strong data-i18n="settings.theme">Görünüm</strong>
-            <p class="muted small" data-i18n="settings.themeHelp">Varsayılan olarak cihazınızın ayarını kullanır.</p>
-          </div>
-          <div class="segmented" role="radiogroup" data-i18n-aria="settings.theme">
-            <button data-theme-value="system" data-i18n="settings.system">Sistem</button>
-            <button data-theme-value="light" data-i18n="settings.light">Açık</button>
-            <button data-theme-value="dark" data-i18n="settings.dark">Koyu</button>
-          </div>
-        </div>
-        <div class="setting">
-          <div>
-            <strong data-i18n="settings.language">Dil</strong>
-            <p class="muted small" data-i18n="settings.languageHelp">Tarayıcınızın diline göre otomatik seçilir.</p>
-          </div>
-          <select id="lang-select" aria-label="Dil">
-            <option value="tr">Türkçe</option>
-            <option value="en">English</option>
-            <option value="zh">中文</option>
-          </select>
-        </div>
+    <section id="donate" class="section donate" hidden>
+      <h2 data-i18n="donateTitle">Bizi destekleyin</h2>
+      <div class="card">
+        <p data-i18n="donateText">Geliştirdiğimiz uygulamaları ücretsiz ve açık tutmamıza yardımcı olabilirsiniz.</p>
+        <a id="donate-btn" class="btn primary" href="#" target="_blank" rel="noopener" data-i18n="donateBtn">Bağış yap</a>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <p>© <span id="year"></span> Canomorph Creative · <a href="https://github.com/canomorph" target="_blank" rel="noopener">github.com/canomorph</a></p>
-  </footer>
-
-  <script src="app.js"></script>
+  <footer class="footer"><p>© <span id="year"></span> Canomorph Creative · <a href="https://github.com/canomorph" target="_blank" rel="noopener">github.com/canomorph</a></p></footer>
 </body>
 </html>
+
