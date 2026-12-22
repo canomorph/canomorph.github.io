@@ -96,16 +96,15 @@ const pt = (id, k) => ((PT[lang] && PT[lang][id]) || PT.en[id])[k];
 const nt = (i, k) => { const f = NEWS[i][k === "t" ? "t" : "x"]; return f[lang] || f.en; };
 const fmtDate = d => { try { return new Date(d).toLocaleDateString(lang, {year:"numeric",month:"long",day:"numeric"}); } catch(e){ return d; } };
 
-const THEME_ICON = { system: "🖥️", light: "☀️", dark: "🌙" };
+const THEME_ORDER = ["system","light","dark"];
 function applyTheme(v) {
-  if (!["system","light","dark"].includes(v)) v = "system";
+  if (!THEME_ORDER.includes(v)) v = "system";
   theme = v;
   localStorage.setItem("canomorph-theme", v);
   document.documentElement.setAttribute("data-theme", v);
+  document.querySelectorAll("#theme-btn .ti").forEach(i => i.style.display = i.dataset.t === v ? "block" : "none");
   const btn = document.getElementById("theme-btn");
-  if (btn) btn.textContent = THEME_ICON[v];
-  document.querySelectorAll("[data-theme-value]").forEach(b =>
-    b.setAttribute("aria-checked", String(b.dataset.themeValue === v)));
+  if (btn) btn.title = btn.getAttribute("aria-label");
 }
 
 function applyLang(l) {
@@ -118,25 +117,44 @@ function applyLang(l) {
   renderPage();
 }
 
-function renderProducts(limit) {
-  const grid = document.getElementById("product-grid");
-  if (!grid) return;
-  grid.innerHTML = "";
-  PRODUCTS.slice(0, limit || PRODUCTS.length).forEach(p => {
-    const icon = p.icon.img ? `<img src="${p.icon.img}" alt="">` : p.icon.emoji;
-    const el = document.createElement("article");
-    el.className = "card";
-    el.innerHTML = `
+const PRODUCTS_PER_PAGE = 9;
+function productCard(p) {
+  const icon = p.icon.img ? `<img src="${p.icon.img}" alt="">` : p.icon.emoji;
+  return `<article class="card">
       <div class="ico">${icon}</div>
       <h3>${pt(p.id,"n")}</h3>
       <span class="tag">${pt(p.id,"tag")}</span>
       <p>${pt(p.id,"d")}</p>
       <div class="links">${p.links.map(([k,href]) =>
-        `<a href="${href}" target="_blank" rel="noopener">${u(k)} →</a>`).join("")}</div>`;
-    grid.appendChild(el);
-  });
-  const more = document.getElementById("more-products");
-  if (more) more.hidden = PRODUCTS.length <= (limit || 0) || !limit;
+        `<a href="${href}" target="_blank" rel="noopener">${u(k)} →</a>`).join("")}</div></article>`;
+}
+
+function renderProducts(limit) {
+  const grid = document.getElementById("product-grid");
+  if (!grid) return;
+  grid.innerHTML = PRODUCTS.slice(0, limit || PRODUCTS.length).map(productCard).join("");
+}
+
+function renderProductsPage() {
+  const grid = document.getElementById("product-grid");
+  if (!grid) return;
+  const pages = Math.max(1, Math.ceil(PRODUCTS.length / PRODUCTS_PER_PAGE));
+  let page = parseInt(new URLSearchParams(location.search).get("page"), 10) || 1;
+  page = Math.min(Math.max(1, page), pages);
+  const start = (page - 1) * PRODUCTS_PER_PAGE;
+  grid.innerHTML = PRODUCTS.slice(start, start + PRODUCTS_PER_PAGE).map(productCard).join("");
+  renderPager("pager", pages, page, "products.html");
+}
+
+function renderPager(id, pages, page, base) {
+  const pager = document.getElementById(id);
+  if (!pager) return;
+  if (pages <= 1) { pager.innerHTML = ""; return; }
+  let html = page > 1 ? `<a href="${base}?page=${page-1}">‹ ${u("prev")}</a>` : `<span class="dis">‹ ${u("prev")}</span>`;
+  for (let p = 1; p <= pages; p++)
+    html += p === page ? `<span class="cur">${p}</span>` : `<a href="${base}?page=${p}">${p}</a>`;
+  html += page < pages ? `<a href="${base}?page=${page+1}">${u("next")} ›</a>` : `<span class="dis">${u("next")} ›</span>`;
+  pager.innerHTML = html;
 }
 
 function newsItem(i) {
@@ -159,13 +177,7 @@ function renderNewsPage() {
   page = Math.min(Math.max(1, page), pages);
   const start = (page - 1) * NEWS_PER_PAGE;
   list.innerHTML = NEWS.slice(start, start + NEWS_PER_PAGE).map((_, j) => newsItem(start + j)).join("");
-  const pager = document.getElementById("pager");
-  let html = "";
-  html += page > 1 ? `<a href="?page=${page-1}">‹ ${u("prev")}</a>` : `<span class="dis">‹ ${u("prev")}</span>`;
-  for (let p = 1; p <= pages; p++)
-    html += p === page ? `<span class="cur">${p}</span>` : `<a href="?page=${p}">${p}</a>`;
-  html += page < pages ? `<a href="?page=${page+1}">${u("next")} ›</a>` : `<span class="dis">${u("next")} ›</span>`;
-  pager.innerHTML = html;
+  renderPager("pager", pages, page, "news.html");
 }
 
 function renderDonate() {
@@ -187,7 +199,7 @@ function renderPage() {
   const page = document.body.dataset.page;
   translateStatic();
   if (page === "home") { renderProducts(HOME_PRODUCTS); renderHomeNews(); renderDonate(); }
-  if (page === "products") renderProducts();
+  if (page === "products") renderProductsPage();
   if (page === "news") renderNewsPage();
 }
 
@@ -199,14 +211,9 @@ document.addEventListener("DOMContentLoaded", () => {
     ls.addEventListener("change", e => applyLang(e.target.value));
   }
   const tbtn = document.getElementById("theme-btn");
-  const tpop = document.getElementById("theme-pop");
-  if (tbtn) {
-    tbtn.addEventListener("click", e => { e.stopPropagation(); tpop.hidden = !tpop.hidden; });
-    document.addEventListener("click", e => { if (!tpop.contains(e.target)) tpop.hidden = true; });
-    document.querySelectorAll("[data-theme-value]").forEach(b =>
-      b.addEventListener("click", () => { applyTheme(b.dataset.themeValue); tpop.hidden = true; }));
-  }
-  document.getElementById("year").textContent = new Date().getFullYear();
+  if (tbtn) tbtn.addEventListener("click", () => {
+    applyTheme(THEME_ORDER[(THEME_ORDER.indexOf(theme) + 1) % THEME_ORDER.length]);
+  });
 
   // Aktif menü bağlantısı
   document.querySelectorAll('[data-nav="' + document.body.dataset.page + '"]').forEach(a => a.classList.add("active"));
