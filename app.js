@@ -91,7 +91,7 @@ const detectLang = () => {
 let lang = localStorage.getItem("canomorph-lang") || detectLang();
 let theme = localStorage.getItem("canomorph-theme") || "system";
 
-const u = k => (UI[lang] && UI[lang][k]) || UI.en[k] || k;
+const u = k => (UI[lang] && UI[lang][k]) || UI.en[k] || "";
 const pt = (id, k) => ((PT[lang] && PT[lang][id]) || PT.en[id])[k];
 const nt = (i, k) => { const f = NEWS[i][k === "t" ? "t" : "x"]; return f[lang] || f.en; };
 const fmtDate = d => { try { return new Date(d).toLocaleDateString(lang, {year:"numeric",month:"long",day:"numeric"}); } catch(e){ return d; } };
@@ -110,7 +110,6 @@ function applyLang(l) {
   localStorage.setItem("canomorph-lang", lang);
   document.documentElement.lang = lang;
   document.documentElement.dir = RTL.includes(lang) ? "rtl" : "ltr";
-  document.querySelectorAll("[data-i18n]").forEach(el => el.textContent = u(el.dataset.i18n));
   const ls = document.getElementById("lang-select");
   if (ls) ls.value = lang;
   renderPage();
@@ -174,13 +173,19 @@ function renderDonate() {
   if (btn) btn.href = DONATION_URL;
 }
 
+function translateStatic() {
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    if (!el.dataset.orig) el.dataset.orig = el.textContent.trim();
+    el.textContent = u(el.dataset.i18n) || el.dataset.orig;
+  });
+}
+
 function renderPage() {
   const page = document.body.dataset.page;
-  document.querySelectorAll("[data-i18n]").forEach(el => el.textContent = u(el.dataset.i18n));
+  translateStatic();
   if (page === "home") { renderProducts(HOME_PRODUCTS); renderHomeNews(); renderDonate(); }
   if (page === "products") renderProducts();
   if (page === "news") renderNewsPage();
-  document.querySelectorAll("[data-i18n]").forEach(el => el.textContent = u(el.dataset.i18n));
 }
 
 document.addEventListener("DOMContentLoaded", () => {
