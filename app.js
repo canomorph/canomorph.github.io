@@ -96,13 +96,16 @@ const pt = (id, k) => ((PT[lang] && PT[lang][id]) || PT.en[id])[k];
 const nt = (i, k) => { const f = NEWS[i][k === "t" ? "t" : "x"]; return f[lang] || f.en; };
 const fmtDate = d => { try { return new Date(d).toLocaleDateString(lang, {year:"numeric",month:"long",day:"numeric"}); } catch(e){ return d; } };
 
+const THEME_ICON = { system: "🖥️", light: "☀️", dark: "🌙" };
 function applyTheme(v) {
   if (!["system","light","dark"].includes(v)) v = "system";
   theme = v;
   localStorage.setItem("canomorph-theme", v);
   document.documentElement.setAttribute("data-theme", v);
-  const sel = document.getElementById("theme-select");
-  if (sel) sel.value = v;
+  const btn = document.getElementById("theme-btn");
+  if (btn) btn.textContent = THEME_ICON[v];
+  document.querySelectorAll("[data-theme-value]").forEach(b =>
+    b.setAttribute("aria-checked", String(b.dataset.themeValue === v)));
 }
 
 function applyLang(l) {
@@ -195,8 +198,14 @@ document.addEventListener("DOMContentLoaded", () => {
     ls.innerHTML = LANGS.map(l => `<option value="${l.code}">${l.name}</option>`).join("");
     ls.addEventListener("change", e => applyLang(e.target.value));
   }
-  const ts = document.getElementById("theme-select");
-  if (ts) ts.addEventListener("change", e => applyTheme(e.target.value));
+  const tbtn = document.getElementById("theme-btn");
+  const tpop = document.getElementById("theme-pop");
+  if (tbtn) {
+    tbtn.addEventListener("click", e => { e.stopPropagation(); tpop.hidden = !tpop.hidden; });
+    document.addEventListener("click", e => { if (!tpop.contains(e.target)) tpop.hidden = true; });
+    document.querySelectorAll("[data-theme-value]").forEach(b =>
+      b.addEventListener("click", () => { applyTheme(b.dataset.themeValue); tpop.hidden = true; }));
+  }
   document.getElementById("year").textContent = new Date().getFullYear();
 
   // Aktif menü bağlantısı

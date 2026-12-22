@@ -6,7 +6,10 @@
   <script>
     (function(){var t=localStorage.getItem("canomorph-theme")||"system";document.documentElement.setAttribute("data-theme",t);})();
   </script>
-  <link rel="icon" href="assets/canomorph-icon.png">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+  <link rel="apple-touch-icon" href="assets/favicon-180.png">
   <link rel="stylesheet" href="style.css?v=4">
   <script src="app.js?v=4" defer></script>
 
@@ -21,11 +24,14 @@
         <a href="news.html" data-nav="news" data-i18n="news">Duyurular</a>
         <a href="contact.html" data-nav="contact" data-i18n="contactNav">İletişim</a>
       </nav>
-      <select id="theme-select" aria-label="Görünüm">
-        <option value="system" data-i18n="system">Sistem</option>
-        <option value="light" data-i18n="light">Açık</option>
-        <option value="dark" data-i18n="dark">Koyu</option>
-      </select>
+      <div class="theme-wrap">
+        <button id="theme-btn" class="icon-btn" aria-label="Görünüm" title="Görünüm">🖥️</button>
+        <div id="theme-pop" class="pop-sm" hidden>
+          <button data-theme-value="system" title="Sistem" aria-label="Sistem">🖥️</button>
+          <button data-theme-value="light" title="Açık" aria-label="Açık">☀️</button>
+          <button data-theme-value="dark" title="Koyu" aria-label="Koyu">🌙</button>
+        </div>
+      </div>
       <select id="lang-select" aria-label="Dil"></select>
     </div>
   </header>
