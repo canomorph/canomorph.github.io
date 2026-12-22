@@ -1,0 +1,156 @@
+{
+  "source_lang": "tr",
+  "ui": {
+    "contactNav": "İletişim",
+    "contactTitle": "İletişim",
+    "contactText": "Bize e-posta veya GitHub üzerinden ulaşabilirsiniz.",
+    "emailLabel": "E-posta",
+    "githubLabel": "GitHub",
+    "products": "Ürünler",
+    "news": "Duyurular",
+    "settings": "Ayarlar",
+    "theme": "Görünüm",
+    "language": "Dil",
+    "system": "Sistem",
+    "light": "Açık",
+    "dark": "Koyu",
+    "heroTitle": "Yazılımı sade, işe yarar ve herkes için",
+    "heroLead": "Canomorph; diyagram, dil öğrenme, ses ve günlük yaşamı kolaylaştıran araçlar geliştirir.",
+    "heroCta": "Ürünleri keşfet",
+    "productsTitle": "Ürünlerimiz",
+    "allProducts": "Tüm ürünleri görüntüle",
+    "newsTitle": "Duyurular",
+    "allNews": "Tüm duyuruları görüntüle",
+    "prev": "Önceki",
+    "next": "Sonraki",
+    "donateTitle": "Bizi destekleyin",
+    "donateText": "Geliştirdiğimiz uygulamaları ücretsiz ve açık tutmamıza yardımcı olabilirsiniz.",
+    "donateBtn": "Bağış yap",
+    "site": "Web sitesi",
+    "repo": "Kaynak kodu",
+    "download": "İndir",
+    "allProductsTitle": "Tüm ürünler"
+  },
+  "products": [
+    {
+      "id": "canomind",
+      "icon": {
+        "img": "assets/canomind-icon.png"
+      },
+      "name": "CanoMind",
+      "tag": "Masaüstü · Windows, macOS, Linux",
+      "desc": "Mind map, akış şeması, organizasyon şeması ve Gantt planları için hafif diyagram editörü.",
+      "date": "2026-11-03",
+      "links": [
+        {
+          "label": "site",
+          "url": "https://canomorph.github.io/canomind.github.io/"
+        },
+        {
+          "label": "repo",
+          "url": "https://github.com/canomorph/canomind"
+        },
+        {
+          "label": "download",
+          "url": "https://github.com/canomorph/canomind/releases"
+        }
+      ]
+    },
+    {
+      "id": "canolang",
+      "icon": {
+        "img": "assets/canolang-icon.png"
+      },
+      "name": "CanoLang",
+      "tag": "Web · Eğitim",
+      "desc": "İngilizce öğrenme ve YDS, YÖKDİL, YDT gibi sınavlara hazırlık uygulaması.",
+      "date": "2026-11-01",
+      "links": [
+        {
+          "label": "site",
+          "url": "https://canomorph.github.io/canolang.github.io/"
+        }
+      ]
+    },
+    {
+      "id": "canoaudio",
+      "icon": {
+        "emoji": "🎚️"
+      },
+      "name": "CanoAudio",
+      "tag": "Tarayıcı · Userscript",
+      "desc": "Web ses ve videosuna 10 bantlı ekolayzır ile bas, orta ve tiz kontrolleri ekler.",
+      "date": "2026-10-01",
+      "links": [
+        {
+          "label": "repo",
+          "url": "https://github.com/canomorph/canoaudio-script"
+        },
+        {
+          "label": "download",
+          "url": "https://github.com/canomorph/canoaudio-script/releases"
+        }
+      ]
+    },
+    {
+      "id": "otoparcam",
+      "icon": {
+        "emoji": "☀️"
+      },
+      "name": "Otoparcam",
+      "tag": "Windows 11 · Masaüstü",
+      "desc": "Kamerayla ekran parlaklığını otomatik ayarlayan, çevrimdışı çalışan uygulama.",
+      "date": "2026-09-01",
+      "links": [
+        {
+          "label": "repo",
+          "url": "https://github.com/canomorph/Otoparcam"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-11-29",
+      "title": "CanoMind 1.0.0 yayında",
+      "text": "Masaüstü diyagram editörünün ilk sürümü Windows, macOS ve Linux için kullanıma sunuldu."
+    },
+    {
+      "date": "2026-11-29",
+      "title": "CanoAudio userscript",
+      "text": "Ekolayzır ve bas/orta/tiz kontrolleri GreasyFork üzerinden indirilebilir."
+    },
+    {
+      "date": "2026-11-01",
+      "title": "CanoLang yayında",
+      "text": "İngilizce öğrenme ve sınav hazırlık uygulamamız web sitesinde yayında."
+    },
+    {
+      "date": "2026-10-01",
+      "title": "Otoparcam Windows 11 için",
+      "text": "Kamerayla parlaklığı otomatik ayarlayan uygulama çevrimdışı çalışıyor."
+    },
+    {
+      "date": "2026-09-01",
+      "title": "Canomorph web sitesi",
+      "text": "Ürünlerimizi ve duyurularımızı tek yerden takip edebileceğiniz site yayında."
+    },
+    {
+      "date": "2026-08-01",
+      "title": "Yeni dil desteği",
+      "text": "Sitemiz 16 dilde kullanılabilir hale geldi."
+    },
+    {
+      "date": "2026-07-01",
+      "title": "Ekipte yeni üyeler",
+      "text": "Canomorph ekibine yeni geliştiriciler katıldı."
+    }
+  ],
+  "contact": {
+    "email": "canomorph@outlook.com",
+    "github": "https://github.com/canomorph"
+  },
+  "donation": {
+    "url": ""
+  }
+}

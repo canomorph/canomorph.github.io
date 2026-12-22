@@ -1,0 +1,43 @@
+name: Otomatik çeviri
+
+on:
+  push:
+    paths:
+      - "content/source.json"
+      - "content/languages.json"
+      - "scripts/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Model önbelleği
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: m2m100-418m
+
+      - name: Bağımlılıklar
+        run: |
+          pip install --index-url https://download.pytorch.org/whl/cpu torch
+          pip install -r scripts/requirements.txt
+
+      - name: Çevirileri üret
+        run: python scripts/translate.py
+
+      - name: Değişiklikleri kaydet
+        run: |
+          git config user.name "canomorph-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add content/i18n
+          git diff --cached --quiet || (git commit -m "Otomatik çeviriler güncellendi" && git push)
