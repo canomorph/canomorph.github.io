@@ -25,7 +25,8 @@ a:hover { text-decoration:underline; }
 .brand { display:flex; align-items:center; gap:10px; color:var(--text); font-weight:600; font-size:1.1rem; }
 .brand:hover { text-decoration:none; }
 .brand img { width:34px; height:34px; border-radius:8px; }
-.nav { display:flex; gap:20px; }
+.topbar .right { display:flex; align-items:center; gap:12px; flex-wrap:wrap; justify-content:flex-end; }
+.nav { display:flex; gap:18px; margin-right:8px; }
 .nav a { color:var(--muted); }
 .nav a:hover, .nav a.active { color:var(--text); text-decoration:none; }
 .settings-wrap { position:relative; }
@@ -33,7 +34,7 @@ a:hover { text-decoration:underline; }
 .icon-btn:hover { background:var(--surface); }
 .pop { position:absolute; right:0; top:48px; width:260px; background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:16px; box-shadow:0 8px 24px rgba(0,0,0,.2); display:flex; flex-direction:column; gap:14px; }
 .pop label { display:block; font-size:.85rem; color:var(--muted); margin-bottom:4px; }
-select { width:100%; font:inherit; padding:8px 10px; border-radius:8px; border:1px solid var(--border); background:var(--bg); color:var(--text); }
+select { width:auto; min-width:120px; font:inherit; padding:8px 10px; border-radius:8px; border:1px solid var(--border); background:var(--bg); color:var(--text); }
 
 .hero { text-align:center; padding:88px 24px 64px; background:linear-gradient(180deg,var(--surface-2),var(--bg)); }
 .hero h1 { font-size:clamp(2rem,5vw,3.2rem); margin:0 0 16px; font-weight:500; letter-spacing:-.02em; }
@@ -78,3 +79,8 @@ select { width:100%; font:inherit; padding:8px 10px; border-radius:8px; border:1
 [dir="rtl"] .nav, [dir="rtl"] .topbar { direction:rtl; }
 @media (max-width:640px) { .nav { gap:12px; font-size:.9rem; } .hero { padding:56px 20px 40px; } }
 .nav a.active { color:var(--text); }
+
+.contact-card { text-decoration:none; color:var(--text); }
+.contact-card:hover { text-decoration:none; background:var(--surface-2); }
+.contact-card p { word-break:break-all; }
+@media (max-width:640px) { .topbar { flex-direction:column; align-items:flex-start; } .topbar .right { width:100%; justify-content:space-between; } }

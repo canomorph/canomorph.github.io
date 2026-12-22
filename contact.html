@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    (function(){var t=localStorage.getItem("canomorph-theme")||"system";document.documentElement.setAttribute("data-theme",t);})();
+  </script>
+  <title>Canomorph · İletişim</title>
+  <link rel="icon" href="assets/canomorph-icon.png">
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="app.js?v=4" defer></script>
+</head>
+<body data-page="contact">
+  <header class="topbar">
+    <a href="index.html" class="brand"><img src="assets/canomorph-icon.png" alt="">Canomorph</a>
+    <div class="right">
+      <nav class="nav">
+        <a href="products.html" data-nav="products" data-i18n="products">Ürünler</a>
+        <a href="news.html" data-nav="news" data-i18n="news">Duyurular</a>
+        <a href="contact.html" data-nav="contact" data-i18n="contactNav">İletişim</a>
+      </nav>
+      <select id="theme-select" aria-label="Görünüm">
+        <option value="system" data-i18n="system">Sistem</option>
+        <option value="light" data-i18n="light">Açık</option>
+        <option value="dark" data-i18n="dark">Koyu</option>
+      </select>
+      <select id="lang-select" aria-label="Dil"></select>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <h2 data-i18n="contactTitle">İletişim</h2>
+      <p class="muted" data-i18n="contactText">Bize e-posta veya GitHub üzerinden ulaşabilirsiniz.</p>
+      <div class="grid">
+        <a class="card contact-card" href="mailto:canomorph@outlook.com">
+          <div class="ico">✉️</div>
+          <h3 data-i18n="emailLabel">E-posta</h3>
+          <p>canomorph@outlook.com</p>
+        </a>
+        <a class="card contact-card" href="https://github.com/canomorph" target="_blank" rel="noopener">
+          <div class="ico">🐙</div>
+          <h3 data-i18n="githubLabel">GitHub</h3>
+          <p>github.com/canomorph</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><p>© <span id="year"></span> Canomorph Creative · <a href="https://github.com/canomorph" target="_blank" rel="noopener">github.com/canomorph</a></p></footer>
+</body>
+</html>

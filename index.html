@@ -7,30 +7,26 @@
     (function(){var t=localStorage.getItem("canomorph-theme")||"system";document.documentElement.setAttribute("data-theme",t);})();
   </script>
   <link rel="icon" href="assets/canomorph-icon.png">
-  <link rel="stylesheet" href="style.css">
-  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="app.js?v=4" defer></script>
 
 <title>Canomorph</title>
 </head>
 <body data-page="home">
   <header class="topbar">
     <a href="index.html" class="brand"><img src="assets/canomorph-icon.png" alt="">Canomorph</a>
-    <nav class="nav">
-      <a href="products.html" data-nav="products" data-i18n="products">Ürünler</a>
-      <a href="news.html" data-nav="news" data-i18n="news">Duyurular</a>
-    </nav>
-    <div class="settings-wrap">
-      <button id="settings-btn" class="icon-btn" aria-label="Ayarlar" data-i18n-aria="settings">⚙</button>
-      <div id="settings-pop" class="pop" hidden>
-        <div><label for="theme-select" data-i18n="theme">Görünüm</label>
-          <select id="theme-select">
-            <option value="system" data-i18n="system">Sistem</option>
-            <option value="light" data-i18n="light">Açık</option>
-            <option value="dark" data-i18n="dark">Koyu</option>
-          </select></div>
-        <div><label for="lang-select" data-i18n="language">Dil</label>
-          <select id="lang-select"></select></div>
-      </div>
+    <div class="right">
+      <nav class="nav">
+        <a href="products.html" data-nav="products" data-i18n="products">Ürünler</a>
+        <a href="news.html" data-nav="news" data-i18n="news">Duyurular</a>
+        <a href="contact.html" data-nav="contact" data-i18n="contactNav">İletişim</a>
+      </nav>
+      <select id="theme-select" aria-label="Görünüm">
+        <option value="system" data-i18n="system">Sistem</option>
+        <option value="light" data-i18n="light">Açık</option>
+        <option value="dark" data-i18n="dark">Koyu</option>
+      </select>
+      <select id="lang-select" aria-label="Dil"></select>
     </div>
   </header>
 
