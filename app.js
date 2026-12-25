@@ -30,14 +30,15 @@ function detectLang(supported) {
 }
 
 async function loadContent() {
-  SRC = await (await fetch("content/source.json")).json();
-  LANGS = await (await fetch("content/languages.json")).json();
+  const get = p => fetch(p, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(p); return r.json(); });
+  SRC = await get("content/source.json");
+  LANGS = await get("content/languages.json");
 }
 
 async function loadTranslations(code) {
   I18N = {};
   if (code === SRC.source_lang) return;
-  try { I18N = await (await fetch(`content/i18n/${code}.json`)).json(); } catch (e) { I18N = {}; }
+  try { I18N = await (await fetch(`content/i18n/${code}.json`, { cache: "no-cache" })).json(); } catch (e) { I18N = {}; }
 }
 
 function applyTheme(v) {
@@ -213,39 +214,22 @@ async function submitApply(e, app) {
   if (f.elements.botcheck.value) return;
   const name = f.elements.name.value.trim(), email = f.elements.email.value.trim();
   if (!name || !f.elements.email.checkValidity() || !email || !f.elements.consent.checked) { set("err", u("formError")); return; }
+  const data = { app: app.id, name, email };
 
-  const forms = SRC.forms || {};
-  if (!forms.access_key) {
-    // Anahtar tanımlı değilse e-posta taslağı açılır (yedek yöntem)
-    const subject = encodeURIComponent(`Test kullanıcısı başvurusu: ${app.name}`);
-    const body = encodeURIComponent(`Ad soyad: ${name}\nE-posta: ${email}`);
-    window.location.href = `mailto:canomorph@outlook.com?subject=${subject}&body=${body}`;
-    set("ok", u("formMail")); return;
+  const endpoint = SRC.forms && SRC.forms.endpoint;
+  if (!endpoint) {
+    msg.className = "form-msg err"; msg.textContent = u("formError"); return;
   }
-
-  btn.disabled = true; set("", u("formSending"));
   try {
-    const r = await fetch(forms.endpoint, {
+    const r = await fetch(endpoint, {
       method: "POST",
       headers: { "Content-Type": "application/json", "Accept": "application/json" },
-      body: JSON.stringify({
-        access_key: forms.access_key,
-        subject: `Test kullanıcısı başvurusu: ${app.name}`,
-        from_name: name,
-        email: email,
-        name: name,
-        app: app.name,
-        message: `Uygulama: ${app.name}\nAd soyad: ${name}\nE-posta: ${email}`,
-        botcheck: false
-      })
+      body: JSON.stringify(data)
     });
-    const data = await r.json().catch(() => ({}));
-    if (r.ok && data.success) { set("ok", u("formSent")); f.reset(); }
-    else set("err", u("formError"));
+    if (!r.ok) throw new Error(r.status);
+    msg.className = "form-msg ok"; msg.textContent = u("formSent"); f.reset();
   } catch (err) {
-    set("err", u("formError"));
-  } finally {
-    btn.disabled = false;
+    msg.className = "form-msg err"; msg.textContent = u("formError");
   }
 }
 
