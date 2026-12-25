@@ -29,7 +29,25 @@
     "site": "Web sitesi",
     "repo": "Kaynak kodu",
     "download": "İndir",
-    "allProductsTitle": "Tüm ürünler"
+    "allProductsTitle": "Tüm ürünler",
+    "testNav": "Test uygulamaları",
+    "testTitle": "Test uygulamaları",
+    "testIntro": "Aynı anda yalnızca birkaç uygulama test edilir. Test kullanıcısı olarak katılarak uygulamayı yayınlanmadan önce deneyebilirsiniz.",
+    "becomeTester": "Test kullanıcısı ol",
+    "applyTitle": "Test kullanıcısı başvurusu",
+    "formName": "Ad soyad",
+    "formEmail": "E-posta adresi",
+    "formSubmit": "Kaydol",
+    "formSent": "Başvurunuz alındı. Teşekkür ederiz.",
+    "formError": "Lütfen tüm alanları doldurun.",
+    "formMail": "Başvuru e-postası gönderildi.",
+    "testInfoTitle": "Kayıt işlemi hakkında",
+    "backToTests": "Test uygulamalarına dön",
+    "testNotFound": "Bu test uygulaması bulunamadı.",
+    "screenshots": "Ekran görüntüleri",
+    "formConsent": "Adım ve e-posta adresimin test başvurusu için kullanılmasını kabul ediyorum.",
+    "formSending": "Gönderiliyor…",
+    "formSpam": "Gönderim doğrulanamadı, lütfen tekrar deneyin."
   },
   "products": [
     {
@@ -152,5 +170,28 @@
   },
   "donation": {
     "url": ""
+  },
+  "testApps": [
+    {
+      "id": "canolang",
+      "icon": "assets/canolang-icon.png",
+      "name": "CanoLang",
+      "description": "İngilizce sınavlara hazırlık tek uygulamada CanoLang; kelime kartları, phrasal verbs, paragraf okuma, cümle çevirisi ve deneme sınavlarıyla YDS, YÖKDİL, YDT ve diğer İngilizce sınavlarına hazırlanmanıza yardımcı olur. Hesap gerektirmez, çevrimdışı çalışır.",
+      "screenshots": [
+        "assets/test/canolang-1.jpg",
+        "assets/test/canolang-2.jpg"
+      ],
+      "steps": [
+        "Test süreci başladığında Google Play test bağlantısı e-posta adresinize gönderilecektir.",
+        "Test katılım postası canomorph@outlook.com adresinden gönderilecektir. Bağlantılara tıklamadan önce gönderen adresini mutlaka kontrol edin.",
+        "Bu adresten aldığınız e-postadaki \"https://play.google.com/apps/testing...\" şeklindeki bağlantıya tıklayın.",
+        "Açılan sayfada \"Testçi olun\" (Become a tester) butonuna tıklayın.",
+        "Son olarak uygulamayı indirerek teste katılın.",
+        "Test bitiminde yeni bir e-posta alacaksınız. Bu e-postayı alana kadar uygulamayı kullanıp test etmeniz gerekmektedir."
+      ]
+    }
+  ],
+  "forms": {
+    "endpoint": "https://formspree.io/f/moewydwj"
   }
 }

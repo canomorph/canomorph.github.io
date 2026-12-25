@@ -150,6 +150,8 @@ function renderPage() {
   if (page === "products") renderProductsPage();
   if (page === "news") renderNewsPage();
   if (page === "contact") renderContact();
+  if (page === "test") renderTestList();
+  if (page === "apply") renderApply();
 }
 
 function renderContact() {
@@ -158,6 +160,93 @@ function renderContact() {
   const gh = document.getElementById("contact-github");
   if (em) { em.href = "mailto:" + c.email; em.querySelector("p").textContent = c.email; }
   if (gh) { gh.href = c.github; gh.querySelector("p").textContent = c.github.replace("https://", ""); }
+}
+
+/* ===== Test uygulamaları ===== */
+function renderTestList() {
+  const root = document.getElementById("test-list");
+  if (!root) return;
+  root.innerHTML = (SRC.testApps || []).map(a => `
+    <article class="test-card">
+      <div class="tc-icon"><img src="${a.icon}" alt="${a.name}"></div>
+      <div class="tc-main">
+        <h3>${a.name}</h3>
+        <p>${tr(a.description)}</p>
+        <div class="tc-cta"><a class="btn primary" href="apply.html?app=${a.id}">${u("becomeTester")}</a></div>
+      </div>
+      <div class="tc-shots">${a.screenshots.map(src => `<img src="${src}" alt="${a.name}">`).join("")}</div>
+    </article>`).join("");
+}
+
+function renderApply() {
+  const root = document.getElementById("apply-root");
+  if (!root) return;
+  const id = new URLSearchParams(location.search).get("app");
+  const a = (SRC.testApps || []).find(x => x.id === id);
+  if (!a) { root.innerHTML = `<p>${u("testNotFound")}</p>`; return; }
+  document.title = `Canomorph · ${a.name}`;
+  root.innerHTML = `
+    <div class="apply-head"><img src="${a.icon}" alt="${a.name}"><h1>${a.name}</h1></div>
+    <p class="apply-desc">${tr(a.description)}</p>
+    <div class="apply-shots">${a.screenshots.map(src => `<img src="${src}" alt="${a.name}">`).join("")}</div>
+    <form class="apply-form" id="apply-form" novalidate>
+      <label>${u("formName")}<input name="name" autocomplete="name" required></label>
+      <label>${u("formEmail")}<input name="email" type="email" autocomplete="email" required></label>
+      <label class="consent"><input type="checkbox" name="consent" required> <span>${u("formConsent")}</span></label>
+      <input type="text" name="botcheck" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
+      <button type="submit">${u("formSubmit")}</button>
+      <p id="form-msg" class="form-msg" role="status"></p>
+    </form>
+    <section class="apply-info">
+      <h2>${u("testInfoTitle")}</h2>
+      <ol>${a.steps.map(st => `<li>${tr(st)}</li>`).join("")}</ol>
+    </section>`;
+  document.getElementById("apply-form").addEventListener("submit", e => submitApply(e, a));
+}
+
+async function submitApply(e, app) {
+  e.preventDefault();
+  const f = e.target, msg = document.getElementById("form-msg"), btn = f.querySelector("button");
+  const set = (cls, text) => { msg.className = "form-msg " + cls; msg.textContent = text; };
+  // Gizli alan doldurulmuşsa bottur, sessizce yok say
+  if (f.elements.botcheck.value) return;
+  const name = f.elements.name.value.trim(), email = f.elements.email.value.trim();
+  if (!name || !f.elements.email.checkValidity() || !email || !f.elements.consent.checked) { set("err", u("formError")); return; }
+
+  const forms = SRC.forms || {};
+  if (!forms.access_key) {
+    // Anahtar tanımlı değilse e-posta taslağı açılır (yedek yöntem)
+    const subject = encodeURIComponent(`Test kullanıcısı başvurusu: ${app.name}`);
+    const body = encodeURIComponent(`Ad soyad: ${name}\nE-posta: ${email}`);
+    window.location.href = `mailto:canomorph@outlook.com?subject=${subject}&body=${body}`;
+    set("ok", u("formMail")); return;
+  }
+
+  btn.disabled = true; set("", u("formSending"));
+  try {
+    const r = await fetch(forms.endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify({
+        access_key: forms.access_key,
+        subject: `Test kullanıcısı başvurusu: ${app.name}`,
+        from_name: name,
+        email: email,
+        name: name,
+        app: app.name,
+        message: `Uygulama: ${app.name}\nAd soyad: ${name}\nE-posta: ${email}`,
+        botcheck: false
+      })
+    });
+    const data = await r.json().catch(() => ({}));
+    if (r.ok && data.success) { set("ok", u("formSent")); f.reset(); }
+    else set("err", u("formError"));
+  } catch (err) {
+    set("err", u("formError"));
+  } finally {
+    btn.disabled = false;
+  }
 }
 
 /* ===== Başlatma ===== */

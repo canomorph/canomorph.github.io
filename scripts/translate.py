@@ -27,6 +27,9 @@ def collect_strings(src):
         out.update([p["name"], p["tag"], p["desc"]])
     for n in src["news"]:
         out.update([n["title"], n["text"]])
+    for a in src.get("testApps", []):
+        out.update([a["description"]])
+        out.update(a["steps"])
     return sorted(s for s in out if s and s.strip())
 
 
