@@ -96,23 +96,24 @@ select { width:auto; min-width:120px; font:inherit; padding:8px 10px; border-rad
 
 /* ===== Test uygulamaları ===== */
 .test-list { display:flex; flex-direction:column; gap:28px; margin-top:28px; }
-.test-card { display:grid; grid-template-columns:200px 1fr 1.2fr; gap:28px; padding:28px; background:var(--surface); border:1px solid var(--border); border-radius:24px; box-shadow:var(--shadow); }
+.test-card { display:grid; grid-template-columns:200px 1fr auto; gap:28px; padding:28px; background:var(--surface); border:1px solid var(--border); border-radius:24px; box-shadow:var(--shadow); }
 .tc-icon img { width:100%; border-radius:44px; display:block; }
 .tc-main { display:flex; flex-direction:column; text-align:left; }
 .tc-main h3 { margin:0 0 10px; font-size:1.8rem; font-weight:500; }
 .tc-main p { margin:0; color:var(--muted); }
 .tc-cta { margin-top:auto; padding-top:24px; text-align:center; }
-.tc-shots { display:flex; gap:14px; overflow-x:auto; align-items:flex-start; }
-.tc-shots img { height:340px; width:auto; border-radius:18px; border:1px solid var(--border); flex-shrink:0; }
-@media (max-width:900px) { .test-card { grid-template-columns:1fr; } .tc-icon { width:120px; } .tc-main { align-items:flex-start; } .tc-cta { text-align:left; } }
+.tc-shots { display:flex; gap:14px; justify-content:flex-end; align-items:flex-start; }
+.tc-shots img { height:272px; width:auto; border-radius:14px; border:1px solid var(--border); flex-shrink:0; }
+@media (max-width:900px) { .test-card { grid-template-columns:1fr; } .tc-icon { width:120px; } .tc-main { align-items:flex-start; } .tc-cta { text-align:left; } .tc-shots { justify-content:flex-start; overflow-x:auto; } }
 
 /* ===== Başvuru sayfası ===== */
 .apply-head { display:flex; align-items:center; gap:22px; margin:12px 0 8px; }
 .apply-head img { width:104px; height:104px; border-radius:28px; }
 .apply-head h1 { margin:0; font-size:2.2rem; font-weight:500; }
 .apply-desc { color:var(--muted); font-size:1.05rem; margin:12px 0 28px; }
-.apply-shots { display:flex; gap:20px; overflow-x:auto; margin-bottom:36px; }
-.apply-shots img { height:560px; width:auto; border-radius:24px; border:1px solid var(--border); flex-shrink:0; }
+.section.apply { max-width:720px; }
+.apply-shots { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-bottom:36px; }
+.apply-shots img { width:100%; height:auto; border-radius:20px; border:1px solid var(--border); display:block; }
 .apply-form { max-width:520px; margin:0 auto; background:var(--surface); border:1px solid var(--border); border-radius:20px; padding:28px; display:flex; flex-direction:column; gap:16px; }
 .apply-form label { display:flex; flex-direction:column; gap:6px; font-size:.95rem; color:var(--muted); }
 .apply-form input { font:inherit; padding:12px 14px; border-radius:10px; border:1px solid var(--border); background:var(--bg); color:var(--text); }
@@ -127,3 +128,7 @@ select { width:auto; min-width:120px; font:inherit; padding:8px 10px; border-rad
 
 .apply-form .consent { flex-direction:row; align-items:flex-start; gap:10px; font-size:.9rem; }
 .apply-form .consent input { width:auto; margin-top:3px; }
+
+/* ===== Ana sayfa: test bölümü ===== */
+.test-banner { display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; padding:22px 28px; background:var(--surface); border:1px solid var(--border); border-radius:20px; box-shadow:var(--shadow); }
+.test-banner h2 { margin:0; font-size:1.5rem; font-weight:500; }

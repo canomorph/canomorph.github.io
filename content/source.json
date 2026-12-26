@@ -47,7 +47,9 @@
     "screenshots": "Ekran görüntüleri",
     "formConsent": "Adım ve e-posta adresimin test başvurusu için kullanılmasını kabul ediyorum.",
     "formSending": "Gönderiliyor…",
-    "formSpam": "Gönderim doğrulanamadı, lütfen tekrar deneyin."
+    "formSpam": "Gönderim doğrulanamadı, lütfen tekrar deneyin.",
+    "testSectionTitle": "Test uygulamaları",
+    "testInspect": "Test uygulamalarını incele"
   },
   "products": [
     {
