@@ -76,5 +76,12 @@
   "Test uygulamaları": "测试应用",
   "Test uygulamalarına dön": "返回测试应用",
   "Test uygulamalarını incele": "查看测试应用",
-  "İngilizce sınavlara hazırlık tek uygulamada CanoLang; kelime kartları, phrasal verbs, paragraf okuma, cümle çevirisi ve deneme sınavlarıyla YDS, YÖKDİL, YDT ve diğer İngilizce sınavlarına hazırlanmanıza yardımcı olur. Hesap gerektirmez, çevrimdışı çalışır.": "英语考试的准备有助于您在单一的实践中([1]);用字母卡,语法字母,段落阅读,句子翻译和试验考试([8]),[7]],[9]和其他英语考试的准备。"
+  "CanoLang, İngilizce sınavlarına hazırlanmanız için tasarlanmış tek bir uygulamadır. YDS, YÖKDİL ve YDT gibi ÖSYM İngilizce sınavlarına odaklanır. Kelime kartları, phrasal verbs, paragraf okuma, cümle çevirisi ve deneme sınavlarını tek uygulamada bir arada sunar. Hesap oluşturmanız gerekmez ve internet bağlantısı olmadan da çalışır. Ücretsiz sürümde sınırlı içerik bulunur, Premium ile tüm içeriklere tek seferlik ödemeyle erişebilirsiniz.": "它是用来准备你的英语考试的单一应用程序,它专注于英语考试,如[8] ,[7] 和[9] 。 它提供单一应用程序的单词卡,字母字母,段落阅读,句子翻译和试验考试。 您不需要创建帐户,并且没有互联网连接,它工作。 免费版本包含有限的内容,您可以通过Premium一次支付访问所有内容。",
+  "Cümle çevirisi: Farklı zorluk seviyelerinde cümleleri yazarak çevirme pratiği.": "句子翻译:在不同困难级别的句子写作的实践。",
+  "Deneme sınavları: ÖSYM formatına yakın, 40 soru, 90 dakika, 100 puan. Çözüm sonrası açıklamalar.": "考試: 接近考試格式, 40 個問題, 90 分鐘, 100 分鐘。",
+  "Günlük çalışma hatırlatıcısı: Seçtiğiniz saatte kısa bir çalışma bildirimi alın.": "每日工作提醒:在您选择的时间内收到一个短暂的工作通知。",
+  "Kelime kartları: YDS ve YÖKDİL kelime listeleri. Öğren, kart, test, yazarak çalış ve doğru/yanlış modları.": "字符串:字符串,字符串,字符串,字符串,字符串,字符串,字符串,字符串。",
+  "Paragraf okuma: Sosyal, fen ve sağlık konularında basitten akademik seviyeye paragraflar.": "阅读段落:在社会,科学和健康问题的简单到学术水平的段落。",
+  "Phrasal verbs: Phrasal verb listeleri ile aynı çalışma modları.": "Phrasal verbs:与 Phrasal verb 列表相同的工作模式。",
+  "Sınav takvimi ve hatırlatıcılar: Yaklaşan YDS, YÖKDİL ve e-YDS tarihlerini görün, sınav ve kelime hatırlatıcısı kurun.": "考試日曆和提醒:查看即將到來的日期,考試和語言提醒。"
 }
