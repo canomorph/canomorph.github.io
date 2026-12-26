@@ -30,6 +30,7 @@ def collect_strings(src):
     for a in src.get("testApps", []):
         out.update([a["description"]])
         out.update(a["steps"])
+        out.update(a.get("features", []))
     return sorted(s for s in out if s and s.strip())
 
 

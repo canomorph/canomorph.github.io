@@ -189,7 +189,10 @@ function renderApply() {
   root.innerHTML = `
     <div class="apply-head"><img src="${a.icon}" alt="${a.name}"><h1>${a.name}</h1></div>
     <p class="apply-desc">${tr(a.description)}</p>
+    <ul class="apply-features">${(a.features || []).map(f => `<li>${tr(f)}</li>`).join("")}</ul>
     <div class="apply-shots">${a.screenshots.map(src => `<img src="${src}" alt="${a.name}">`).join("")}</div>
+    <div class="apply-form-wrap">
+    <h2 class="form-title">${u("applyTitle")}</h2>
     <form class="apply-form" id="apply-form" novalidate>
       <label>${u("formName")}<input name="name" autocomplete="name" required></label>
       <label>${u("formEmail")}<input name="email" type="email" autocomplete="email" required></label>
@@ -199,6 +202,7 @@ function renderApply() {
       <button type="submit">${u("formSubmit")}</button>
       <p id="form-msg" class="form-msg" role="status"></p>
     </form>
+    </div>
     <section class="apply-info">
       <h2>${u("testInfoTitle")}</h2>
       <ol>${a.steps.map(st => `<li>${tr(st)}</li>`).join("")}</ol>

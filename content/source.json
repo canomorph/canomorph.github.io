@@ -178,7 +178,7 @@
       "id": "canolang",
       "icon": "assets/canolang-icon.png",
       "name": "CanoLang",
-      "description": "İngilizce sınavlara hazırlık tek uygulamada CanoLang; kelime kartları, phrasal verbs, paragraf okuma, cümle çevirisi ve deneme sınavlarıyla YDS, YÖKDİL, YDT ve diğer İngilizce sınavlarına hazırlanmanıza yardımcı olur. Hesap gerektirmez, çevrimdışı çalışır.",
+      "description": "CanoLang, İngilizce sınavlarına hazırlanmanız için tasarlanmış tek bir uygulamadır. YDS, YÖKDİL ve YDT gibi ÖSYM İngilizce sınavlarına odaklanır. Kelime kartları, phrasal verbs, paragraf okuma, cümle çevirisi ve deneme sınavlarını tek uygulamada bir arada sunar. Hesap oluşturmanız gerekmez ve internet bağlantısı olmadan da çalışır. Ücretsiz sürümde sınırlı içerik bulunur, Premium ile tüm içeriklere tek seferlik ödemeyle erişebilirsiniz.",
       "screenshots": [
         "assets/test/canolang-1.jpg",
         "assets/test/canolang-2.jpg"
@@ -190,6 +190,15 @@
         "Açılan sayfada \"Testçi olun\" (Become a tester) butonuna tıklayın.",
         "Son olarak uygulamayı indirerek teste katılın.",
         "Test bitiminde yeni bir e-posta alacaksınız. Bu e-postayı alana kadar uygulamayı kullanıp test etmeniz gerekmektedir."
+      ],
+      "features": [
+        "Kelime kartları: YDS ve YÖKDİL kelime listeleri. Öğren, kart, test, yazarak çalış ve doğru/yanlış modları.",
+        "Phrasal verbs: Phrasal verb listeleri ile aynı çalışma modları.",
+        "Paragraf okuma: Sosyal, fen ve sağlık konularında basitten akademik seviyeye paragraflar.",
+        "Cümle çevirisi: Farklı zorluk seviyelerinde cümleleri yazarak çevirme pratiği.",
+        "Deneme sınavları: ÖSYM formatına yakın, 40 soru, 90 dakika, 100 puan. Çözüm sonrası açıklamalar.",
+        "Sınav takvimi ve hatırlatıcılar: Yaklaşan YDS, YÖKDİL ve e-YDS tarihlerini görün, sınav ve kelime hatırlatıcısı kurun.",
+        "Günlük çalışma hatırlatıcısı: Seçtiğiniz saatte kısa bir çalışma bildirimi alın."
       ]
     }
   ],
