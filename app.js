@@ -96,8 +96,6 @@ function renderHomeNews() {
   const list = document.getElementById("news-list");
   if (!list) return;
   list.innerHTML = SRC.news.slice(0, HOME_NEWS).map(newsItem).join("");
-  const more = document.getElementById("more-news");
-  if (more) more.hidden = SRC.news.length <= HOME_NEWS;
 }
 
 function renderNewsPage() {
