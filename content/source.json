@@ -98,7 +98,7 @@
         "img": "assets/canoaudio-icon.png"
       },
       "name": "CanoAudio",
-      "tag": "Tarayıcı · Userscript",
+      "tag": "Userscript",
       "desc": "Web ses ve videosuna 10 bantlı ekolayzır ile bas, orta ve tiz kontrolleri ekler.",
       "date": "2026-10-01",
       "links": [
@@ -118,7 +118,7 @@
         "img": "assets/otoparcam-icon.png"
       },
       "name": "Otoparcam",
-      "tag": "Windows 11 · Masaüstü",
+      "tag": "Windows",
       "desc": "Kamerayı aralıklı kontrol ederek ekran parlaklığını otomatik ayarlama uygulaması.",
       "date": "2026-09-01",
       "links": [
