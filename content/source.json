@@ -144,7 +144,8 @@
       "date": "2026-10-01",
       "title": "Otoparcam yayınlandı",
       "text": "Kamerayla parlaklığı otomatik ayarlayan uygulama çevrimdışı çalışıyor."
-    },
+    }
+  ],
   "donation": {
     "url": ""
   },
@@ -178,5 +179,9 @@
   ],
   "forms": {
     "endpoint": "https://formspree.io/f/moewydwj"
+  },
+  "contact": {
+    "email": "canomorph@outlook.com",
+    "github": "https://github.com/canomorph"
   }
 }
