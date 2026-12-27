@@ -136,3 +136,6 @@ select { width:auto; min-width:120px; font:inherit; padding:8px 10px; border-rad
 /* ===== Ana sayfa: test bölümü ===== */
 .test-banner { display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; padding:22px 28px; background:var(--surface); border:1px solid var(--border); border-radius:20px; box-shadow:var(--shadow); }
 .test-banner h2 { margin:0; font-size:1.5rem; font-weight:500; }
+
+.back-btn { margin-bottom:12px; }
+.apply-info li strong { font-weight:700; }

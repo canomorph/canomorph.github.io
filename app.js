@@ -179,6 +179,12 @@ function renderTestList() {
     </article>`).join("");
 }
 
+/* Adımlardaki kritik ögeleri (bağlantı, e-posta, tırnak içi buton metni) kalın yazar */
+function emphasize(text) {
+  const safe = text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  return safe.replace(/("[^"]+"|“[^”]+”|„[^“]+“|https?:\/\/\S+|[\w.+-]+@[\w-]+(?:\.[\w-]+)+)/g, m => `<strong>${m}</strong>`);
+}
+
 function renderApply() {
   const root = document.getElementById("apply-root");
   if (!root) return;
@@ -205,7 +211,7 @@ function renderApply() {
     </div>
     <section class="apply-info">
       <h2>${u("testInfoTitle")}</h2>
-      <ol>${a.steps.map(st => `<li>${tr(st)}</li>`).join("")}</ol>
+      <ol>${a.steps.map(st => `<li>${emphasize(tr(st))}</li>`).join("")}</ol>
     </section>`;
   document.getElementById("apply-form").addEventListener("submit", e => submitApply(e, a));
 }
