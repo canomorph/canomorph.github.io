@@ -65,7 +65,6 @@
   "Gönderiliyor…": "送られている...",
   "Gönderim doğrulanamadı, lütfen tekrar deneyin.": "送信が確認されていないので、再度お試しください。",
   "Kaydol": "登録",
-  "Kayıt işlemi hakkında": "記録について",
   "Lütfen tüm alanları doldurun.": "すべてのフィールドを記入してください。",
   "Son olarak uygulamayı indirerek teste katılın.": "最後に、実験を下げて行ってください。",
   "Test bitiminde yeni bir e-posta alacaksınız. Bu e-postayı alana kadar uygulamayı kullanıp test etmeniz gerekmektedir.": "テスト終了時に新しいメールが届きますので、このメールを受け取るまでアプリケーションを使用してテストする必要があります。",
@@ -83,5 +82,6 @@
   "Kelime kartları: YDS ve YÖKDİL kelime listeleri. Öğren, kart, test, yazarak çalış ve doğru/yanlış modları.": "言葉のカード: [8] と [7] の単語リスト. 学習、カード、テスト、書き込み、正しい/間違ったモード。",
   "Paragraf okuma: Sosyal, fen ve sağlık konularında basitten akademik seviyeye paragraflar.": "段落の読み方:社会的、科学的、健康問題の単純な学術レベルの段落。",
   "Phrasal verbs: Phrasal verb listeleri ile aynı çalışma modları.": "Phrasal verbs は、Phrasal verb リストと同じ作業モードです。",
-  "Sınav takvimi ve hatırlatıcılar: Yaklaşan YDS, YÖKDİL ve e-YDS tarihlerini görün, sınav ve kelime hatırlatıcısı kurun.": "試験の日程と思い出:近づく日付を見、試験と単語の思い出を作成します。"
+  "Sınav takvimi ve hatırlatıcılar: Yaklaşan YDS, YÖKDİL ve e-YDS tarihlerini görün, sınav ve kelime hatırlatıcısı kurun.": "試験の日程と思い出:近づく日付を見、試験と単語の思い出を作成します。",
+  "Kayıt süreci nasıl işleyecek": "レコーディングプロセスはどのように行われますか"
 }

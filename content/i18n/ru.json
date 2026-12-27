@@ -65,7 +65,6 @@
   "Gönderiliyor…": "Посылается...",
   "Gönderim doğrulanamadı, lütfen tekrar deneyin.": "Послание не подтверждено, пожалуйста, попробуйте снова.",
   "Kaydol": "Регистрация",
-  "Kayıt işlemi hakkında": "О процессе регистрации",
   "Lütfen tüm alanları doldurun.": "Пожалуйста, заполните все поля.",
   "Son olarak uygulamayı indirerek teste katılın.": "В конце концов, присоединяйтесь к тесту.",
   "Test bitiminde yeni bir e-posta alacaksınız. Bu e-postayı alana kadar uygulamayı kullanıp test etmeniz gerekmektedir.": "Если вы хотите, чтобы ваш ребенок был счастливым, вы должны быть уверены, что ваш ребенок будет счастливым.",
@@ -83,5 +82,6 @@
   "Kelime kartları: YDS ve YÖKDİL kelime listeleri. Öğren, kart, test, yazarak çalış ve doğru/yanlış modları.": "Итак, если вы хотите, чтобы ваш ребенок был счастливым, вы должны быть уверены, что ваш ребенок будет счастливым и счастливым.",
   "Paragraf okuma: Sosyal, fen ve sağlık konularında basitten akademik seviyeye paragraflar.": "Ученые выяснили, что у женщин, страдающих аллергическими заболеваниями, наблюдается повышенный риск развития аллергических реакций, а у женщин – повышенный риск развития аллергических реакций.",
   "Phrasal verbs: Phrasal verb listeleri ile aynı çalışma modları.": "Потому что, если вы хотите, чтобы ваш ребенок был счастлив, вы должны быть уверены в том, что ваш ребенок будет счастлив.",
-  "Sınav takvimi ve hatırlatıcılar: Yaklaşan YDS, YÖKDİL ve e-YDS tarihlerini görün, sınav ve kelime hatırlatıcısı kurun.": "Посмотрите календарь испытаний и напоминания: Даты приближения [8] и [7] и [8] и установите напоминание испытаний и слов."
+  "Sınav takvimi ve hatırlatıcılar: Yaklaşan YDS, YÖKDİL ve e-YDS tarihlerini görün, sınav ve kelime hatırlatıcısı kurun.": "Посмотрите календарь испытаний и напоминания: Даты приближения [8] и [7] и [8] и установите напоминание испытаний и слов.",
+  "Kayıt süreci nasıl işleyecek": "Как будет работать процесс регистрации"
 }

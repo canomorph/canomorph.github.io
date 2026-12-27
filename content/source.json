@@ -14,8 +14,8 @@
     "system": "Sistem",
     "light": "Açık",
     "dark": "Koyu",
-    "heroTitle": "Yazılımı sade, işe yarar ve herkes için",
-    "heroLead": "Canomorph; diyagram, dil öğrenme, ses ve günlük yaşamı kolaylaştıran araçlar geliştirir.",
+    "heroTitle": "Herkes için işe yarar ve etkili yazılımlar",
+    "heroLead": "Canomorph; farklı platformlarda günlük yaşamı kolaylaştıran faydalı araçlar geliştirir.",
     "heroCta": "Ürünleri keşfet",
     "productsTitle": "Ürünlerimiz",
     "allProducts": "Tüm ürünleri görüntüle",
@@ -32,17 +32,17 @@
     "allProductsTitle": "Tüm ürünler",
     "testNav": "Test uygulamaları",
     "testTitle": "Test uygulamaları",
-    "testIntro": "Aynı anda yalnızca birkaç uygulama test edilir. Test kullanıcısı olarak katılarak uygulamayı yayınlanmadan önce deneyebilirsiniz.",
+    "testIntro": "Test kullanıcısı olarak uygulamayı yayınlanmadan önce ve gelişme sürecinde deneyebilir ve yeni özellikler herkesten önce deneyimleyebilirsiniz.",
     "becomeTester": "Test kullanıcısı ol",
-    "applyTitle": "Test kullanıcısı başvurusu",
+    "applyTitle": "Test kullanıcısı olmak için başvur",
     "formName": "Ad soyad",
     "formEmail": "E-posta adresi",
     "formSubmit": "Kaydol",
-    "formSent": "Başvurunuz alındı. Teşekkür ederiz.",
-    "formError": "Lütfen tüm alanları doldurun.",
+    "formSent": "Başvurunuz alındı, test detaylarını aşağıda okuyabilirsiniz. Teşekkürler.",
+    "formError": "Lütfen gerekli tüm alanları doldurun.",
     "formMail": "Başvuru e-postası gönderildi.",
-    "testInfoTitle": "Kayıt süreci nasıl işleyecek",
-    "backToTests": "Test uygulamalarına dön",
+    "testInfoTitle": "Kayıt süreci nasıl işliyor?",
+    "backToTests": "Geri dön",
     "testNotFound": "Bu test uygulaması bulunamadı.",
     "screenshots": "Ekran görüntüleri",
     "formConsent": "Adım ve e-posta adresimin test başvurusu için kullanılmasını kabul ediyorum.",
@@ -58,8 +58,8 @@
         "img": "assets/canomind-icon.png"
       },
       "name": "CanoMind",
-      "tag": "Masaüstü · Windows, macOS, Linux",
-      "desc": "Mind map, akış şeması, organizasyon şeması ve Gantt planları için hafif diyagram editörü.",
+      "tag": "Windows, macOS, Linux",
+      "desc": "Mind map, akış şeması, organizasyon şeması ve Gantt planları için hafif diyagram editörü ve beyaz tahta uygulaması.",
       "date": "2026-11-03",
       "links": [
         {
@@ -82,8 +82,8 @@
         "img": "assets/canolang-icon.png"
       },
       "name": "CanoLang",
-      "tag": "Web · Eğitim",
-      "desc": "İngilizce öğrenme ve YDS, YÖKDİL, YDT gibi sınavlara hazırlık uygulaması.",
+      "tag": "Android",
+      "desc": "İngilizce öğrenme ve YDS, YÖKDİL, YDT gibi sınavlara hazırlık için eğitim uygulaması.",
       "date": "2026-11-01",
       "links": [
         {
@@ -95,7 +95,7 @@
     {
       "id": "canoaudio",
       "icon": {
-        "emoji": "🎚️"
+        "img": "assets/canoaudio-icon.png"
       },
       "name": "CanoAudio",
       "tag": "Tarayıcı · Userscript",
@@ -115,11 +115,11 @@
     {
       "id": "otoparcam",
       "icon": {
-        "emoji": "☀️"
+        "img": "assets/otoparcam-icon.png"
       },
       "name": "Otoparcam",
       "tag": "Windows 11 · Masaüstü",
-      "desc": "Kamerayla ekran parlaklığını otomatik ayarlayan, çevrimdışı çalışan uygulama.",
+      "desc": "Kamerayı aralıklı kontrol ederek ekran parlaklığını otomatik ayarlama uygulaması.",
       "date": "2026-09-01",
       "links": [
         {
@@ -133,43 +133,18 @@
     {
       "date": "2026-11-29",
       "title": "CanoMind 1.0.0 yayında",
-      "text": "Masaüstü diyagram editörünün ilk sürümü Windows, macOS ve Linux için kullanıma sunuldu."
+      "text": "CanoMind diyagram editörünün ilk sürümü Windows, macOS ve Linux için yayında."
     },
     {
       "date": "2026-11-29",
       "title": "CanoAudio userscript",
-      "text": "Ekolayzır ve bas/orta/tiz kontrolleri GreasyFork üzerinden indirilebilir."
-    },
-    {
-      "date": "2026-11-01",
-      "title": "CanoLang yayında",
-      "text": "İngilizce öğrenme ve sınav hazırlık uygulamamız web sitesinde yayında."
+      "text": "Ekolayzır ve bas/orta/tiz kontrolleri tüm tarayıcılarca script çalıştırma eklentileri için yayında."
     },
     {
       "date": "2026-10-01",
-      "title": "Otoparcam Windows 11 için",
+      "title": "Otoparcam yayınlandı",
       "text": "Kamerayla parlaklığı otomatik ayarlayan uygulama çevrimdışı çalışıyor."
     },
-    {
-      "date": "2026-09-01",
-      "title": "Canomorph web sitesi",
-      "text": "Ürünlerimizi ve duyurularımızı tek yerden takip edebileceğiniz site yayında."
-    },
-    {
-      "date": "2026-08-01",
-      "title": "Yeni dil desteği",
-      "text": "Sitemiz 16 dilde kullanılabilir hale geldi."
-    },
-    {
-      "date": "2026-07-01",
-      "title": "Ekipte yeni üyeler",
-      "text": "Canomorph ekibine yeni geliştiriciler katıldı."
-    }
-  ],
-  "contact": {
-    "email": "canomorph@outlook.com",
-    "github": "https://github.com/canomorph"
-  },
   "donation": {
     "url": ""
   },
@@ -178,27 +153,26 @@
       "id": "canolang",
       "icon": "assets/canolang-icon.png",
       "name": "CanoLang",
-      "description": "CanoLang, İngilizce sınavlarına hazırlanmanız için tasarlanmış tek bir uygulamadır. YDS, YÖKDİL ve YDT gibi ÖSYM İngilizce sınavlarına odaklanır. Kelime kartları, phrasal verbs, paragraf okuma, cümle çevirisi ve deneme sınavlarını tek uygulamada bir arada sunar. Hesap oluşturmanız gerekmez ve internet bağlantısı olmadan da çalışır. Ücretsiz sürümde sınırlı içerik bulunur, Premium ile tüm içeriklere tek seferlik ödemeyle erişebilirsiniz.",
+      "description": "CanoLang, İngilizce sınavlarına hazırlanmanız için tasarlanmış bir uygulamadır. YDS, YÖKDİL, IELTS gibi İngilizce sınavlarına odaklanır. Kelime kartları, phrasal verbs, paragraf okuma, cümle çevirisi ve deneme sınavlarını tek uygulamada bir arada sunar. Hesap oluşturmanız gerekmez ve internet bağlantısı olmadan çalışır. Ücretsiz sürümde sınırlı içerik bulunur, Premium ile tüm içeriklere tek seferlik ödemeyle erişebilirsiniz.",
       "screenshots": [
         "assets/test/canolang-1.jpg",
         "assets/test/canolang-2.jpg"
       ],
       "steps": [
         "Test süreci başladığında Google Play test bağlantısı e-posta adresinize gönderilecektir.",
-        "Test katılım postası canomorph@outlook.com adresinden gönderilecektir. Bağlantılara tıklamadan önce gönderen adresini mutlaka kontrol edin.",
+        "Test katılım postası canomorph@outlook.com adresinden gönderilecektir. Bağlantılara tıklamadan önce gönderen adresini mutlaka kontrol ediniz.",
         "Bu adresten aldığınız e-postadaki \"https://play.google.com/apps/testing...\" şeklindeki bağlantıya tıklayın.",
         "Açılan sayfada \"Testçi olun\" (Become a tester) butonuna tıklayın.",
-        "Son olarak uygulamayı indirerek teste katılın.",
+        "Son olarak uygulamayı indirip kullanarak test sürecine katılın.",
         "Test bitiminde yeni bir e-posta alacaksınız. Bu e-postayı alana kadar uygulamayı kullanıp test etmeniz gerekmektedir."
       ],
       "features": [
-        "Kelime kartları: YDS ve YÖKDİL kelime listeleri. Öğren, kart, test, yazarak çalış ve doğru/yanlış modları.",
-        "Phrasal verbs: Phrasal verb listeleri ile aynı çalışma modları.",
-        "Paragraf okuma: Sosyal, fen ve sağlık konularında basitten akademik seviyeye paragraflar.",
-        "Cümle çevirisi: Farklı zorluk seviyelerinde cümleleri yazarak çevirme pratiği.",
-        "Deneme sınavları: ÖSYM formatına yakın, 40 soru, 90 dakika, 100 puan. Çözüm sonrası açıklamalar.",
-        "Sınav takvimi ve hatırlatıcılar: Yaklaşan YDS, YÖKDİL ve e-YDS tarihlerini görün, sınav ve kelime hatırlatıcısı kurun.",
-        "Günlük çalışma hatırlatıcısı: Seçtiğiniz saatte kısa bir çalışma bildirimi alın."
+        "Kelime kartları: Sınavlarda sorulan kelimelerle düzenlenmiş listeler. Öğren, kart, test, yazarak çalış ve doğru/yanlış modları.",
+        "Phrasal verbs: Sınavlarda sorulan phrasal verb/deyimsel fillerle düzenlenmiş listeler. Öğren, kart, test, yazarak çalış ve doğru/yanlış modları.",
+        "Paragraf okuma: Sosyal, fen ve sağlık konularında temel seviyeden akademik seviyeye kadar çeşitli zorluklarda okuyabileceğiniz paragraflar.",
+        "Cümle çevirisi: Farklı zorluk seviyelerinde cümleleri yazarak çevirme antrenmanı.",
+        "Deneme sınavları: ÖSYM formatına yakın, 40 soruluk denemeyi, 90 dakika içinde çözün. Çözüm açıklamalarıyla birlikte.",
+        "Sınav takvimi ve hatırlatıcılar: Yaklaşan YDS, YÖKDİL ve e-YDS tarihlerini görün, günlük çalışma hatırlatıcı ile çalışma saatlerini ve kelime hatırlatıcı ile belirli aralıklarla kelime öğrenme bildirimleri alın."
       ]
     }
   ],

@@ -65,7 +65,6 @@
   "Gönderiliyor…": "is sent...",
   "Gönderim doğrulanamadı, lütfen tekrar deneyin.": "No confirmation, please try again.",
   "Kaydol": "registered",
-  "Kayıt işlemi hakkında": "About the registration process",
   "Lütfen tüm alanları doldurun.": "Please fill out all fields.",
   "Son olarak uygulamayı indirerek teste katılın.": "Finally, join the test by downloading the application.",
   "Test bitiminde yeni bir e-posta alacaksınız. Bu e-postayı alana kadar uygulamayı kullanıp test etmeniz gerekmektedir.": "You will receive a new e-mail at the end of the test. you will need to use and test the application until you receive this e-mail.",
@@ -83,5 +82,6 @@
   "Kelime kartları: YDS ve YÖKDİL kelime listeleri. Öğren, kart, test, yazarak çalış ve doğru/yanlış modları.": "Word cards: [8] and [7] word lists. learning, card, test, work by writing and correct/fake modes.",
   "Paragraf okuma: Sosyal, fen ve sağlık konularında basitten akademik seviyeye paragraflar.": "Paragraph Reading: Paragraphs from simple to academic level in social, science and health issues.",
   "Phrasal verbs: Phrasal verb listeleri ile aynı çalışma modları.": "Phrasal verbs: the same working modes as Phrasal verb lists.",
-  "Sınav takvimi ve hatırlatıcılar: Yaklaşan YDS, YÖKDİL ve e-YDS tarihlerini görün, sınav ve kelime hatırlatıcısı kurun.": "See the exam calendar and reminders: The date of the approaching [8] and [7] and [8] and set the exam and word reminders."
+  "Sınav takvimi ve hatırlatıcılar: Yaklaşan YDS, YÖKDİL ve e-YDS tarihlerini görün, sınav ve kelime hatırlatıcısı kurun.": "See the exam calendar and reminders: The date of the approaching [8] and [7] and [8] and set the exam and word reminders.",
+  "Kayıt süreci nasıl işleyecek": "How the registration process will work"
 }
