@@ -65,7 +65,6 @@
   "Gönderiliyor…": "É enviado...",
   "Gönderim doğrulanamadı, lütfen tekrar deneyin.": "O envio não foi confirmado, por favor tente novamente.",
   "Kaydol": "Registo",
-  "Kayıt işlemi hakkında": "Sobre o processo de registo",
   "Lütfen tüm alanları doldurun.": "Por favor, preencha todos os campos.",
   "Son olarak uygulamayı indirerek teste katılın.": "Finalmente, faça o teste para baixar a aplicação.",
   "Test bitiminde yeni bir e-posta alacaksınız. Bu e-postayı alana kadar uygulamayı kullanıp test etmeniz gerekmektedir.": "No final do teste, você receberá um novo e-mail. você precisa usar e testar o aplicativo até receber esse e-mail.",
@@ -83,5 +82,6 @@
   "Kelime kartları: YDS ve YÖKDİL kelime listeleri. Öğren, kart, test, yazarak çalış ve doğru/yanlış modları.": "As cartas de palavras: [8] e [7] listas de palavras. aprendizagem, cartas, testes, trabalho por escrito e modos corretos / erros.",
   "Paragraf okuma: Sosyal, fen ve sağlık konularında basitten akademik seviyeye paragraflar.": "Leia parágrafos: parágrafos de simples para o nível acadêmico em assuntos sociais, científicos e de saúde.",
   "Phrasal verbs: Phrasal verb listeleri ile aynı çalışma modları.": "Verbas frases: os mesmos modos de trabalho que as listas de verbas frases.",
-  "Sınav takvimi ve hatırlatıcılar: Yaklaşan YDS, YÖKDİL ve e-YDS tarihlerini görün, sınav ve kelime hatırlatıcısı kurun.": "Veja o calendário do exame e os relembradores: Veja as datas da aproximação [8] e [8] e crie o relembrador do exame e da palavra."
+  "Sınav takvimi ve hatırlatıcılar: Yaklaşan YDS, YÖKDİL ve e-YDS tarihlerini görün, sınav ve kelime hatırlatıcısı kurun.": "Veja o calendário do exame e os relembradores: Veja as datas da aproximação [8] e [8] e crie o relembrador do exame e da palavra.",
+  "Kayıt süreci nasıl işleyecek": "Como funciona o processo de registo"
 }
