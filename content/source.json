@@ -36,7 +36,7 @@
     "becomeTester": "Test kullanıcısı ol",
     "applyTitle": "Test kullanıcısı olmak için başvur",
     "formName": "Ad soyad",
-    "formEmail": "E-posta adresi",
+    "formEmail": "E-posta adresi(Google Play'de oturum açtığınız adres olmalı)",
     "formSubmit": "Kaydol",
     "formSent": "Başvurunuz alındı, test detaylarını aşağıda okuyabilirsiniz. Teşekkürler.",
     "formError": "Lütfen gerekli tüm alanları doldurun.",
