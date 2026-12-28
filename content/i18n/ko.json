@@ -38,7 +38,6 @@
   "Başvuru e-postası gönderildi.": "신청서 이메일이 전송되었습니다.",
   "Bu adresten aldığınız e-postadaki \"https://play.google.com/apps/testing...\" şeklindeki bağlantıya tıklayın.": "이 주소에서 받은 이메일에서 \"https://play.google.com/apps/testing...\" 형식의 링크를 클릭합니다.",
   "Bu test uygulaması bulunamadı.": "이 테스트는 발견되지 않았다.",
-  "E-posta adresi": "이메일 주소",
   "Ekran görüntüleri": "스크린 이미지",
   "Gönderiliyor…": "보내는 ...",
   "Gönderim doğrulanamadı, lütfen tekrar deneyin.": "배송이 확인되지 않았으므로 다시 시도하시기 바랍니다.",
@@ -74,5 +73,6 @@
   "Userscript": "[ 19 ] [ 19 ]",
   "Windows": "[ 13 ] [ 13 ] [ 13 ]",
   "Windows, macOS, Linux": "[중고] [중고] [중고] [중고] [중고] [중고] [중고] [중고] [중고]",
-  "İngilizce öğrenme ve YDS, YÖKDİL, YDT gibi sınavlara hazırlık için eğitim uygulaması.": "영어를 가르치고, 영어를 가르치고, 영어를 가르치고, 영어를 가르치고, 영어를 가르치고,"
+  "İngilizce öğrenme ve YDS, YÖKDİL, YDT gibi sınavlara hazırlık için eğitim uygulaması.": "영어를 가르치고, 영어를 가르치고, 영어를 가르치고, 영어를 가르치고, 영어를 가르치고,",
+  "E-posta adresi(Google Play'de oturum açtığınız adres olmalı)": "이메일 주소(Google Play에 로그인한 주소가 있어야 합니다)"
 }

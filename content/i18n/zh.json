@@ -38,7 +38,6 @@
   "Başvuru e-postası gönderildi.": "已发送申请电子邮件。",
   "Bu adresten aldığınız e-postadaki \"https://play.google.com/apps/testing...\" şeklindeki bağlantıya tıklayın.": "请点击您从此地址获取的电子邮件中的“https://play.google.com/apps/testing...”的链接。",
   "Bu test uygulaması bulunamadı.": "这个测试没有找到。",
-  "E-posta adresi": "电子邮件地址",
   "Ekran görüntüleri": "屏幕图像",
   "Gönderiliyor…": "发送...",
   "Gönderim doğrulanamadı, lütfen tekrar deneyin.": "发送未经验证,请再次尝试。",
@@ -74,5 +73,6 @@
   "Userscript": "( ) ) )",
   "Windows": "13 )。",
   "Windows, macOS, Linux": "以此为主,以此为主。",
-  "İngilizce öğrenme ve YDS, YÖKDİL, YDT gibi sınavlara hazırlık için eğitim uygulaması.": "如《古兰经》《古兰经》《古兰经》《古兰经》《古兰经》《古兰经》《古兰经》《古兰经》"
+  "İngilizce öğrenme ve YDS, YÖKDİL, YDT gibi sınavlara hazırlık için eğitim uygulaması.": "如《古兰经》《古兰经》《古兰经》《古兰经》《古兰经》《古兰经》《古兰经》《古兰经》",
+  "E-posta adresi(Google Play'de oturum açtığınız adres olmalı)": "电子邮件地址(必须是您登录到 Google Play 的地址)"
 }

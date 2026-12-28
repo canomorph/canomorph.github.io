@@ -38,7 +38,6 @@
   "Başvuru e-postası gönderildi.": "आवेदन ईमेल भेजा गया है।",
   "Bu adresten aldığınız e-postadaki \"https://play.google.com/apps/testing...\" şeklindeki bağlantıya tıklayın.": "इस पते से प्राप्त ईमेल में \"https://play.google.com/apps/testing...\" के रूप में लिंक पर क्लिक करें।",
   "Bu test uygulaması bulunamadı.": "इस परीक्षण का प्रयोग नहीं किया गया।",
-  "E-posta adresi": "ईमेल पता",
   "Ekran görüntüleri": "स्क्रीन छवियों",
   "Gönderiliyor…": "भेजा जाता है...",
   "Gönderim doğrulanamadı, lütfen tekrar deneyin.": "भेजने की पुष्टि नहीं की गई है, कृपया फिर से कोशिश करें।",
@@ -74,5 +73,6 @@
   "Userscript": "[ 19 ]",
   "Windows": "[१३]",
   "Windows, macOS, Linux": "[१३] और [१२] और [१४]",
-  "İngilizce öğrenme ve YDS, YÖKDİL, YDT gibi sınavlara hazırlık için eğitim uygulaması.": "अंग्रेज़ी में पढ़ाई, पढ़ाई, पढ़ाई, पढ़ाई, पढ़ाई, पढ़ाई, पढ़ाई, पढ़ाई, पढ़ाई, पढ़ाई, पढ़ाई"
+  "İngilizce öğrenme ve YDS, YÖKDİL, YDT gibi sınavlara hazırlık için eğitim uygulaması.": "अंग्रेज़ी में पढ़ाई, पढ़ाई, पढ़ाई, पढ़ाई, पढ़ाई, पढ़ाई, पढ़ाई, पढ़ाई, पढ़ाई, पढ़ाई, पढ़ाई",
+  "E-posta adresi(Google Play'de oturum açtığınız adres olmalı)": "ईमेल पता (Google Play पर साइन इन करने के लिए पता होना चाहिए)"
 }

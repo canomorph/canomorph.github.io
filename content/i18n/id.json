@@ -38,7 +38,6 @@
   "Başvuru e-postası gönderildi.": "Surat permohonan telah dikirim.",
   "Bu adresten aldığınız e-postadaki \"https://play.google.com/apps/testing...\" şeklindeki bağlantıya tıklayın.": "Klik link \"https://play.google.com/apps/testing...\" di email yang Anda terima dari alamat ini.",
   "Bu test uygulaması bulunamadı.": "Pengujian ini tidak ditemukan.",
-  "E-posta adresi": "Alamat email",
   "Ekran görüntüleri": "Gambar layar",
   "Gönderiliyor…": "dikirimkan...",
   "Gönderim doğrulanamadı, lütfen tekrar deneyin.": "Pengiriman tidak disahkan, silakan coba lagi.",
@@ -74,5 +73,6 @@
   "Userscript": "[ 19 ] dan",
   "Windows": "[13 ] dan",
   "Windows, macOS, Linux": "Maka dari itu, maka (dengan demikian)",
-  "İngilizce öğrenme ve YDS, YÖKDİL, YDT gibi sınavlara hazırlık için eğitim uygulaması.": "Dalam bahasa inggris dan bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris dan bahasa inggris."
+  "İngilizce öğrenme ve YDS, YÖKDİL, YDT gibi sınavlara hazırlık için eğitim uygulaması.": "Dalam bahasa inggris dan bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris, bahasa inggris dan bahasa inggris.",
+  "E-posta adresi(Google Play'de oturum açtığınız adres olmalı)": "Alamat email (diwajibkan alamat yang Anda log masuk ke Google Play)"
 }
