@@ -38,7 +38,6 @@
   "Başvuru e-postası gönderildi.": "Die E-Mail des Antrags wurde geschickt.",
   "Bu adresten aldığınız e-postadaki \"https://play.google.com/apps/testing...\" şeklindeki bağlantıya tıklayın.": "Klicken Sie auf den Link \"https://play.google.com/apps/testing...\" in der E-Mail, die Sie von dieser Adresse erhalten haben.",
   "Bu test uygulaması bulunamadı.": "Diese Prüfung wurde nicht gefunden.",
-  "E-posta adresi": "E-Mail Adresse",
   "Ekran görüntüleri": "Bildschirmbildungen",
   "Gönderiliyor…": "Es wird gesendet...",
   "Gönderim doğrulanamadı, lütfen tekrar deneyin.": "Die Sendung wurde nicht bestätigt, versuchen Sie bitte erneut.",
@@ -74,5 +73,6 @@
   "Userscript": "[ 19 ]",
   "Windows": "[ 13 ]",
   "Windows, macOS, Linux": "Und dann ist es [14], [14]",
-  "İngilizce öğrenme ve YDS, YÖKDİL, YDT gibi sınavlara hazırlık için eğitim uygulaması.": "Englisch und Englisch lernen, um sich zu erlernen und zu erlernen."
+  "İngilizce öğrenme ve YDS, YÖKDİL, YDT gibi sınavlara hazırlık için eğitim uygulaması.": "Englisch und Englisch lernen, um sich zu erlernen und zu erlernen.",
+  "E-posta adresi(Google Play'de oturum açtığınız adres olmalı)": "E-Mail-Adresse (der Adresse, an der Sie sich auf Google Play angemeldet haben)"
 }

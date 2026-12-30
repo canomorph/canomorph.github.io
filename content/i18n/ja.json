@@ -38,7 +38,6 @@
   "Başvuru e-postası gönderildi.": "申請メールが送られました。",
   "Bu adresten aldığınız e-postadaki \"https://play.google.com/apps/testing...\" şeklindeki bağlantıya tıklayın.": "このアドレスから受け取った電子メールの「https://play.google.com/apps/testing...」のリンクをクリックします。",
   "Bu test uygulaması bulunamadı.": "このテストは見つかりませんでした。",
-  "E-posta adresi": "メールアドレス",
   "Ekran görüntüleri": "スクリーン画像",
   "Gönderiliyor…": "送られている...",
   "Gönderim doğrulanamadı, lütfen tekrar deneyin.": "送信が確認されていないので、再度お試しください。",
@@ -74,5 +73,6 @@
   "Userscript": "☆☆☆☆☆☆",
   "Windows": "【13】",
   "Windows, macOS, Linux": "☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆",
-  "İngilizce öğrenme ve YDS, YÖKDİL, YDT gibi sınavlara hazırlık için eğitim uygulaması.": "イギリス語を学び、学び、学び、学び、学び、学び。"
+  "İngilizce öğrenme ve YDS, YÖKDİL, YDT gibi sınavlara hazırlık için eğitim uygulaması.": "イギリス語を学び、学び、学び、学び、学び、学び。",
+  "E-posta adresi(Google Play'de oturum açtığınız adres olmalı)": "メールアドレス(Google Playでログインしたアドレスでなければなりません)"
 }
